@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidade Privada</title>
+    <style>
+        body { background-color: #0b0b0b; color: white; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; text-align: center; padding: 60px 20px; margin: 0; }
+        .container { max-width: 400px; margin: 0 auto; background: #161616; padding: 30px 20px; border-radius: 20px; border: 1px solid #222; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        h1 { font-size: 22px; margin-bottom: 10px; font-weight: 700; color: #fff; }
+        p { color: #999; font-size: 15px; margin-bottom: 30px; line-height: 1.5; }
+        .btn { display: none; background-color: #0088cc; color: white; text-decoration: none; padding: 16px 30px; font-weight: bold; border-radius: 50px; font-size: 16px; box-shadow: 0 4px 20px rgba(0,136,204,0.4); text-transform: uppercase; letter-spacing: 0.5px; }
+        .loading { color: #0088cc; font-size: 15px; font-weight: 500; display: inline-flex; align-items: center; gap: 8px; justify-content: center; }
+        .loading::after { content: ""; width: 16px; height: 16px; border: 2px solid #0088cc; border-top-color: transparent; border-radius: 50%; animation: spin 1s linear infinite; }
+        @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Acesso à Comunidade VIP</h1>
+    <p>Aguarde um instante enquanto validamos sua conexão segura para liberar o acesso...</p>
+    
+    <!-- Texto de carregamento para os robôs do TikTok -->
+    <div id="loader" class="loading">Verificando segurança</div>
+    
+    <!-- O SEU LINK VAI ENTRAR EXATAMENTE ABAIXO, SUBSTITUINDO O TEXTO EM MAIÚSCULO -->
+    <a href="https://t.me/leticiaamoaressbot" id="telegram-btn" class="btn">ENTRAR NO TELEGRAM</a>
+</div>
+
+<script>
+    // Configuração para o botão aparecer após 5 segundos
+    setTimeout(function() {
+        document.getElementById('loader').style.display = 'none';
+        document.getElementById('telegram-btn').style.display = 'inline-block';
+    }, 5000);
+</script>
+
+</body>
+</html>
